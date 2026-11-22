@@ -57,11 +57,15 @@ PLEASE do not interact with me if you are: basic DNI, pro-AI, Dandy's World, For
 We really do like to talk (really just listen). We can easily get excited when interests are mentioned, especially near friends. If it ever gets too much, don't hesitate to tell me LOL.
 Our anxiey can be REALLY bad... bare with us lmao
 
-<details>
+</details>
+
 
 <p align="center">
  divider
- 
+
+ <details>
+  <summary>──⠀interests　  </summary>
+  
 <p align="center">
 if you are in any of these fandoms, it's heavily encouaged to interact! 
 - Fnaf 
@@ -84,18 +88,29 @@ if you are in any of these fandoms, it's heavily encouaged to interact!
 </p>
 
 
+</details>
 
+<p align="center">
+ divider 3
 
 <details>
   <summary>──⠀friends　  </summary>
-<div align="center">
  
+<p align="center">
 my dear bf jack, tawny, shepherd, johnathan, scruffy, rhea, my irl babies grey, eli, ava, river, lane/vik, ellie and leigha, and rayne :3 even tho youre all older than me
+</details>
+
+<p align="center">
+ divider 4
+
+
 </div>
 <details>
 
 <p align="center">
 We're quite active in the regiment community. You can find Us in 24th, GCR, SPI, and SANGO. We've been in SWS (yikes), CYNrs, SCR, LC, SBR, and a couple of others as well. Fun fact: TSA is the first regiment I've been a CO in! I'm an NCO in SPI, and was in SCR ^_^. You may know us as Streber if you were active in 2023ish, but now we usually use Roy or Giyuu lol.
+
+</details>
 
 <p align="center">
  Thank you for visiting our GitHub <3 Feel free to sign my ata, whisper, or sit with me! :3
