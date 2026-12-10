@@ -97,7 +97,7 @@ if you are in any of these fandoms, it's heavily encouaged to interact!
   <summary>──⠀friends　  </summary>
  
 <p align="center">
-my dear bf jack, tawny, shepherd, johnathan, scruffy, rhea, my irl babies grey, eli, ava, river, lane/vik, ellie and leigha, and rayne :3 even tho youre all older than me
+my dear WIFE Johnathan, tawny, shepherd, johnathan, scruffy, rhea, my irl babies grey, eli, ava, river, lane/vik, ellie and leigha, and rayne :3 even tho youre all older than me
 </details>
 
 <p align="center">
