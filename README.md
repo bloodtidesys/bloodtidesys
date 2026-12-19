@@ -4,6 +4,7 @@
  it looks like buns idk what the fuck i did wrong it looekd fine like five mins ago
  
  <p align="center">
+  ![](https://komarev.com/ghpvc/?username=bloodtidesys&abbreviated=true)
 ![](https://komarev.com/ghpvc/?bloodtidesys&color=8644A5)
 </br>
 </br>
