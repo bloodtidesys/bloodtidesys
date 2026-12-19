@@ -4,8 +4,8 @@
  it looks like buns idk what the fuck i did wrong it looekd fine like five mins ago
  
  <p align="center">
-<img src="43e88ad9.png" width="300" align="left" >
-" width="300">
+picture somehow
+  
 ![](https://komarev.com/ghpvc/?username=bloodtidesys&color=8644A5)
 </br>
 </br>
