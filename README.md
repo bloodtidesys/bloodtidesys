@@ -5,6 +5,7 @@
  
  <p align="center">
 picture somehow
+  <p align="center>
 ![](https://komarev.com/ghpvc/?username=bloodtidesys&color=8644A5)
 </br>
 </br>
