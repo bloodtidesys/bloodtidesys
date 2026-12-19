@@ -1,10 +1,9 @@
 <p align="center">
- im highkey gonna redo ths it looks like hot ass im so fucking sorry
- also i sometimes spam follow i like stalking githubs
- it looks like buns idk what the fuck i did wrong it looekd fine like five mins ago
+it looks like buns idk what the fuck i did wrong it looekd fine like five mins ago
+ ugly ass wip page
  
  <p align="center">
-  ![](https://komarev.com/ghpvc/?username=bloodtidesys&abbreviated=true)
+  png so cute goes somewhere i cant figure this shit out i wanna actually kms
 ![](https://komarev.com/ghpvc/?bloodtidesys&color=8644A5)
 </br>
 </br>
