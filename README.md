@@ -4,6 +4,8 @@ it looks like buns idk what the fuck i did wrong it looekd fine like five mins a
  
  <p align="center">
   png so cute goes somewhere i cant figure this shit out i wanna actually kms
+  ![Profile views](https://komarev.com/ghpvc/?username=bloodtidesys&label=Visitors&color=8644A5&style=flat-square)
+
 ![](https://komarev.com/ghpvc/?bloodtidesys&color=8644A5)
 </br>
 </br>
