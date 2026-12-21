@@ -4,7 +4,6 @@ it looks like buns idk what the fuck i did wrong it looekd fine like five mins a
  
  <p align="center">
   png so cute goes somewhere i cant figure this shit out i wanna actually kms
-![](https://komarev.com/ghpvc/?bloodtidesys&color=8644A5)
 </br>
 </br>
 ${\textsf{\color{#683F99} leo}}$ ‎  ‎  ‎ ${\textsf{\color{#683F99} drew}}$ ‎  ‎   ‎‎ ${\textsf{\color{#683F99} K0DEX}}$
